@@ -10,13 +10,13 @@
   "files": {
     "md": {
       "path": "reports/market/2026/12/03/MARKET-2026-12-03-0800/report.md",
-      "bytes": 5428,
-      "sha256": "633e21fc5f5bff6d76f49bb4279e0f207890c6d39261b01a465af0bfbe811b67"
+      "bytes": 5488,
+      "sha256": "b9ca098792533c9074d5902af862ddd12f6b29a024d7c371b5afb6acc1df3bff"
     },
     "json": {
       "path": "reports/market/2026/12/03/MARKET-2026-12-03-0800/data.json",
-      "bytes": 4723,
-      "sha256": "b74abbb0be6c8a2b44a9bfc4026dccf15117621e669f0b02f692fe342ea38ec1"
+      "bytes": 4722,
+      "sha256": "af3d50d3f66d7dbc272b7c5792ec1bdb78b6271ad428a45f7a9f9501ed878a18"
     }
   }
 }
