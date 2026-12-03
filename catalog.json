@@ -2,6 +2,20 @@
   "schema_version": 2,
   "reports": [
     {
+      "run_key": "MARKET-2026-12-03-0800",
+      "agent": "market",
+      "date": "2026-12-03",
+      "scheduled_time": "08:00",
+      "title": "每日市场与新闻联播简报｜2026-12-03 08:00",
+      "summary": "美股指数分化、AI资本开支与出口合规检验、美国就业制造业韧性、霍尔木兹原油风险、日元贬值及中国扩内需政策表态；A/H官方收盘原始数据缺口明确保留。",
+      "status": "DEGRADED",
+      "schema_version": 2,
+      "files": {
+        "md": "reports/market/2026/12/03/MARKET-2026-12-03-0800/report.md",
+        "json": "reports/market/2026/12/03/MARKET-2026-12-03-0800/data.json"
+      }
+    },
+    {
       "run_key": "MARKET-2026-11-23-2030",
       "agent": "market",
       "date": "2026-11-23",
