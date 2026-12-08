@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "run_key": "MARKET-2026-12-08-2000",
+  "agent": "market",
+  "date": "2026-12-08",
+  "scheduled_time": "20:00",
+  "title": "每日市场与新闻联播简报｜2026-12-08 20:00",
+  "summary": "A股普涨但成交略缩，恒生指数修复；日本GDP二次速報收缩、RBA维持4.85%；AI科技股反弹伴随NVIDIA披露风险；五部门乳业升级意见提出2030年目标。12月8日新闻联播节目条目尚未核验，A股官方原始行情缺口明确保留。",
+  "status": "DEGRADED",
+  "files": {
+    "md": {
+      "path": "reports/market/2026/12/08/MARKET-2026-12-08-2000/report.md",
+      "bytes": 4985,
+      "sha256": "63f8a4922d89a2da0139df1caf99bedf18b0bd9e58d6446db8941fde9937732a"
+    },
+    "json": {
+      "path": "reports/market/2026/12/08/MARKET-2026-12-08-2000/data.json",
+      "bytes": 4960,
+      "sha256": "7c06b29e4eedbd000efc3684bb4921eb89d6178f694c8acc5e2d9ccabfb432ed"
+    }
+  }
+}
